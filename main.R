@@ -137,6 +137,7 @@ search_filter <- function() {
 
 # ==========================================================
 # UPDATE  (grades; auto-recalculates FinalAverage & Remarks)
+# Module owner: RITO, Thaddeus Simon O.
 # ==========================================================
 update_record <- function() {
   cat("\n--- Update Grades ---\n")
@@ -167,6 +168,7 @@ update_record <- function() {
 
 # ==========================================================
 # DELETE
+# Module owner: RITO, Thaddeus Simon O.
 # ==========================================================
 delete_record <- function() {
   cat("\n--- Delete Record ---\n")
@@ -189,6 +191,7 @@ delete_record <- function() {
 
 # ==========================================================
 # SAVE / LOAD CSV  (write.csv / read.csv)
+# Module owner: RITO, Thaddeus Simon O.
 # ==========================================================
 save_csv <- function() {
   write.csv(student_records, DATA_FILE, row.names = FALSE)
@@ -216,6 +219,7 @@ load_csv <- function() {
 
 # ==========================================================
 # DESCRIPTIVE STATISTICS  (overall + per program)
+# Module owner: RITO, Thaddeus Simon O.
 # ==========================================================
 summary_stats <- function() {
   cat("\n--- Summary Statistics (FinalAverage) ---\n")
