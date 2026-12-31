@@ -11,6 +11,7 @@ VALID_PROGRAMS <- c("BSIT", "BSCS", "BSIS")
 START_ID       <- 2026001L
 
 # ---------- Data model: student_records (10 columns, 0 rows) ----------
+# Module owner: RAMIRO, John Ronie
 empty_records <- function() {
   data.frame(
     StudentId      = integer(),    # 1  auto-increment from 2026001
@@ -31,6 +32,7 @@ student_records <- empty_records()
 last_id <- START_ID - 1L
 
 # ---------- Input helpers (with validation) ----------
+# Module owner: RAMIRO, John Ronie
 ask_text <- function(prompt) {
   repeat {
     x <- trimws(readline(prompt))
