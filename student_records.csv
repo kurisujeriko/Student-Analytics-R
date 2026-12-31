@@ -1,0 +1,5 @@
+"StudentId","FullName","Program","YearLevel","MidtermGrade","FinalExamGrade","AttendanceRate","FinalAverage","Remarks","DateRecorded"
+2026001,"John Ronie D. Ramiro","BSCS",4,90,96,100,93.6,"Passed",2026-12-21
+2026002,"Cris Jericho Aco","BSCS",4,94,80,60,85.6,"Passed",2026-12-21
+2026003,"Abdurasheed David","BSCS",4,90,85,80,87,"Passed",2026-12-21
+2026004,"Simon Rito","BSIT",4,100,40,88,64,"Failed",2026-12-21
