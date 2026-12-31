@@ -75,6 +75,7 @@ show_table <- function(df) {
 
 # ==========================================================
 # CREATE
+# Module owner: ACO, Cris Jericho DL.
 # ==========================================================
 add_record <- function() {
   cat("\n--- Add Record ---\n")
@@ -108,6 +109,7 @@ add_record <- function() {
 
 # ==========================================================
 # READ
+# Module owner: ACO, Cris Jericho DL.
 # ==========================================================
 view_all <- function() {
   cat("\n--- All Records ---\n")
@@ -116,6 +118,7 @@ view_all <- function() {
 
 # ==========================================================
 # SEARCH / FILTER  (dplyr::filter by Program or Remarks)
+# Module owner: ACO, Cris Jericho DL.
 # ==========================================================
 search_filter <- function() {
   cat("\n--- Search / Filter ---\n")
@@ -307,7 +310,7 @@ make_plots <- function() {
 main_menu <- function() {
   repeat {
     cat("\n==========================================\n")
-    cat("  STUDENT PERFORMANCE & ANALYTICS SYSTEM\n")
+    cat("  STUDENT RECORDS & ANALYTICS SYSTEM (BSCS 4-1)\n")
     cat("==========================================\n")
     cat(" 1. Add Record\n")
     cat(" 2. View All Records\n")
