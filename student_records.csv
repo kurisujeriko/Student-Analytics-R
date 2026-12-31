@@ -1,5 +1,7 @@
 "StudentId","FullName","Program","YearLevel","MidtermGrade","FinalExamGrade","AttendanceRate","FinalAverage","Remarks","DateRecorded"
-2026001,"John Ronie D. Ramiro","BSCS",4,90,96,100,93.6,"Passed",2026-12-21
-2026002,"Cris Jericho Aco","BSCS",4,94,80,60,85.6,"Passed",2026-12-21
-2026003,"Abdurasheed David","BSCS",4,90,85,80,87,"Passed",2026-12-21
-2026004,"Simon Rito","BSIT",4,100,40,88,64,"Failed",2026-12-21
+2026001,"Abdurasheed David","BSCS",4,88,92,95,90.4,"Passed",2026-12-31
+2026002,"John Ronie D. Ramiro","BSCS",4,90,96,100,93.6,"Passed",2026-12-31
+2026003,"Cris Jericho DL. Aco","BSIT",4,85,88,65,86.8,"Passed",2026-12-31
+2026004,"Thaddeus Simon O. Rito","BSIS",4,82,79,90,80.2,"Passed",2026-12-31
+2026005,"Coleen C. Santiago","BSIS",4,76,68,72,71.2,"Failed",2026-12-31
+2026006,"Mark Reyes","BSIT",3,85,80,88,82,"Passed",2026-12-31
