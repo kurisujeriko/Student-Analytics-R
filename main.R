@@ -307,7 +307,7 @@ make_plots <- function() {
 main_menu <- function() {
   repeat {
     cat("\n==========================================\n")
-    cat("  STUDENT PERFORMANCE & ANALYTICS SYSTEM\n")
+    cat("  STUDENT PERFORMANCE & ACADEMIC ANALYTICS SYSTEM\n")
     cat("==========================================\n")
     cat(" 1. Add Record\n")
     cat(" 2. View All Records\n")
