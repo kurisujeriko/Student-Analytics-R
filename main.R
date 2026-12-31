@@ -266,6 +266,7 @@ summary_stats <- function() {
 
 # ==========================================================
 # DATA VISUALIZATION  (ggplot2, saved to plots/)
+# Module owner: SANTIAGO, Coleen C.
 # ==========================================================
 make_plots <- function() {
   cat("\n--- Generating Plots ---\n")
